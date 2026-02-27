@@ -1,0 +1,14 @@
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\bin\Debug\net8.0\MetodoBusqueda.exe
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\bin\Debug\net8.0\MetodoBusqueda.deps.json
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\bin\Debug\net8.0\MetodoBusqueda.runtimeconfig.json
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\bin\Debug\net8.0\MetodoBusqueda.dll
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\bin\Debug\net8.0\MetodoBusqueda.pdb
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\MetodoBusqueda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\MetodoBusqueda.AssemblyInfoInputs.cache
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\MetodoBusqueda.AssemblyInfo.cs
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\MetodoBusqueda.csproj.CoreCompileInputs.cache
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\MetodoBusqueda.dll
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\refint\MetodoBusqueda.dll
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\MetodoBusqueda.pdb
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\MetodoBusqueda.genruntimeconfig.cache
+C:\Users\sando\OneDrive\Escritorio\Universidad 5\Programacion 3\MetodoBusqueda\MetodoBusqueda\obj\Debug\net8.0\ref\MetodoBusqueda.dll
