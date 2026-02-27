@@ -1,0 +1,86 @@
+========================================
+PSEUDOCÓDIGO DE ALGORITMOS DE BÚSQUEDA
+========================================
+
+
+1. ALGORITMO DE BÚSQUEDA SECUENCIAL (LINEAL)
+
+
+FUNCIÓN BusquedaSecuencial(arreglo, elementoBuscado)
+    PARA i DESDE 0 HASTA longitud(arreglo) - 1 HACER
+        SI arreglo[i] ES IGUAL A elementoBuscado ENTONCES
+            RETORNAR i
+        FIN SI
+    FIN PARA
+    RETORNAR -1  // Elemento no encontrado
+FIN FUNCIÓN
+
+
+Explicación:
+- Recorre el arreglo elemento por elemento desde el inicio
+- Compara cada elemento con el valor buscado
+- Si lo encuentra, retorna su posición (índice)
+- Si termina de recorrer todo el arreglo sin encontrarlo, retorna -1
+- Complejidad: O(n) - en el peor caso revisa todos los elementos
+
+
+
+2. ALGORITMO DE BÚSQUEDA BINARIA
+
+
+FUNCIÓN BusquedaBinaria(arreglo, elementoBuscado)
+    izquierda <- 0
+    derecha <- longitud(arreglo) - 1
+    
+    MIENTRAS izquierda <= derecha HACER
+        medio <- (izquierda + derecha) / 2
+        
+        SI arreglo[medio] ES IGUAL A elementoBuscado ENTONCES
+            RETORNAR medio
+        SINO SI elementoBuscado < arreglo[medio] ENTONCES
+            derecha <- medio - 1  // Buscar en mitad izquierda
+        SINO
+            izquierda <- medio + 1  // Buscar en mitad derecha
+        FIN SI
+    FIN MIENTRAS
+    
+    RETORNAR -1  // Elemento no encontrado
+FIN FUNCIÓN
+
+
+Explicación:
+- REQUIERE que el arreglo esté ordenado
+- Divide el arreglo a la mitad en cada iteración
+- Compara el elemento del medio con el valor buscado
+- Si es menor, descarta la mitad derecha y busca en la izquierda
+- Si es mayor, descarta la mitad izquierda y busca en la derecha
+- Complejidad: O(log n) - mucho más rápido que búsqueda secuencial
+
+
+=====================================================
+3. COMPARACIÓN DE EFICIENCIA
+=====================================================
+
+¿Cuál es más eficiente? BÚSQUEDA BINARIA
+
+Razones:
+1. Velocidad: 
+   - Secuencial: O(n) - tiempo lineal
+   - Binaria: O(log n) - tiempo logarítmico
+   
+2. Ejemplo con 1,000,000 elementos:
+   - Secuencial: puede hacer hasta 1,000,000 comparaciones
+   - Binaria: hace máximo 20 comparaciones
+   
+3. Ventaja de Búsqueda Binaria:
+   - Elimina la mitad de elementos en cada paso
+   - Extremadamente rápida en arreglos grandes
+   
+4. Desventaja de Búsqueda Binaria:
+   - Solo funciona con arreglos ordenados
+   - Si el arreglo no está ordenado, primero hay que ordenarlo
+   
+5. Cuándo usar cada una:
+   - Secuencial: Arreglos pequeños o desordenados
+   - Binaria: Arreglos grandes y ordenados
+
